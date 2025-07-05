@@ -33,33 +33,52 @@ Nesta etapa, o usuário informa os constructos teóricos que serão utilizados c
 - Para cada um, preencha os campos de Nome e Definição;
 - Clique em Salvar Constructos ao finalizar.
 
+**Figura 03**
+
+![Figura 03](img/imagem03.png)
+
 **Opção B – Cadastro via Planilha**
 
 - Faça upload de um arquivo `.xlsx` contendo os constructos;
 - Assim que o arquivo é colocado, o sistema exibirá os dados da planilha na tela;
 - As colunas devem conter `Nome` e `Definição`.
 
-**Figura 03**
+**Figura 04**
 
-![Figura 03](img/imagem03.png)
+![Figura 04](img/imagem04.png)
+
+
+**Figura 05**
+
+![Figura 05](img/imagem05.png)
+
 
 ## 🔹 Etapa 3 – Upload da Planilha com Quotes
 
 O usuário carrega uma planilha com os trechos de entrevistas (quotes) que serão classificados.
+
+
+**Figura 06**
+
+![Figura 06](img/imagem06.png)
+
 
 Após o upload:
 
 - Selecione a coluna que contém os quotes;
 - Escolha a coluna onde será salva a classificação gerada.
 
+
+**Figura 07**
+
+![Figura 07](img/imagem07.png)
+
+
 Faça a associação entre as colunas da planilha e o que o sistema espera.
 
 Após definir as colunas, aparece a Etapa 4.
 
 
-**Figura 04**
-
-![Figura 04](img/imagem04.png)
 
 
 ## 🔹 Etapa 4 – Classificação com IA
@@ -71,9 +90,9 @@ Escolha o modelo de IA mais adequado ao seu objetivo de pesquisa:
 - `HybridQuoteClassifier` (embeddings + LLM);
 - `ConstructSimilarityClassifier` (baseado em similaridade direta).
 
-**Figura 05**
+**Figura 08**
 
-![Figura 05](img/imagem05.png)
+![Figura 08](img/imagem08.png)
 
 
 ## 🔎 Inclusão de Exemplos Anotados (opcional)
@@ -84,14 +103,18 @@ Para modelos LLM e híbridos, é possível fornecer uma planilha com exemplos. D
 - Coluna `Constructo`
 - Coluna `Justificativa`
 
+**Figura 09**
+
+![Figura 09](img/imagem09.png)
+
 Após carregar a planilha, associe as colunas corretamente.
 
 Clique em **Confirmar Exemplos** para visualizar os dados interpretados pela IA.
 
 
-**Figura 06**
+**Figura 11**
 
-![Figura 06](img/imagem06.png)
+![Figura 11](img/imagem11.png)
 
 
 ## ▶️ Iniciar Classificação com IA
@@ -104,9 +127,15 @@ Se clicar em **Não**, será possível escolher outro modelo e reiniciar.
 
 Se clicar em **Sim**, o processo começa imediatamente.
 
-**Figura 10**
+**Figura 12**
 
-![Figura 10](img/imagem10.png)
+![Figura 12](img/imagem12.png)
+
+OBS.: É possível interromper a classificação a qualquer momento, clicando em **Interromper Classificação**
+
+**Figura 13**
+
+![Figura 13](img/imagem13.png)
 
 
 ## Etapa 5 – Avaliação dos Resultados
@@ -119,11 +148,16 @@ Com a classificação automática concluída, o sistema permite comparar com uma
 
 > Antes de fazer o upload, abra a planilha e garanta que as informações estejam corretamente organizadas.
 
+**Figura 14**
+
+![Figura 14](img/imagem14.png)
+
 Após a avaliação, será possível baixar a planilha com os resultados célula a célula e um relatório em PDF com os dados gerais.
 
-**Figura 13**
 
-![Figura 13](img/imagem13.png)
+**Figura 15**
+
+![Figura 15](img/imagem15.png)
 
 
 ## 💬 Suporte com Assistente IA
