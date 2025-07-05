@@ -64,7 +64,7 @@ Nesta etapa, o usuário informa os **constructos teóricos** que serão utilizad
 
 **Figura 05**
 
-![Etapa 05](img/imagem05.png)
+![Etapa 05](img/image05.png)
 
 
 ---
@@ -79,7 +79,7 @@ Após o upload:
 
 **Figura 06**
 
-![Etapa 06](img/imagem06.png)
+![Etapa 06](img/image06.png)
 
 
 ---
@@ -96,7 +96,7 @@ Escolha o modelo de IA mais adequado ao seu objetivo de pesquisa:
 
 **Figura 07**
 
-![Etapa 07](img/imagem07.png)
+![Etapa 07](img/image07.png)
 
 ### 🔎 Inclusão de Exemplos Anotados (opcional)
 Para modelos LLM e híbridos, é possível fornecer uma planilha com exemplos.
@@ -107,11 +107,11 @@ Deve conter:
 
 **Figura 08**
 
-![Etapa 08](img/imagem08.png)
+![Etapa 08](img/image08.png)
 
 **Figura 09**
 
-![Etapa 09](img/imagem09.png)
+![Etapa 09](img/image09.png)
 
 ### ▶️ Iniciar Classificação com IA
 - Clique em **Iniciar Classificação com IA**;
@@ -120,11 +120,11 @@ Deve conter:
 
 **Figura 10**
 
-![Etapa 10](img/imagem10.png)
+![Etapa 10](img/image10.png)
 
 **Figura 11**
 
-![Etapa 11](img/imagem11.png)
+![Etapa 11](img/image11.png)
 
 
 ---
@@ -138,15 +138,15 @@ Com a classificação automática concluída, o sistema permite comparar com uma
 
 **Figura 12**
 
-![Etapa 12](img/imagem12.png)
+![Etapa 12](img/image12.png)
 
 **Figura 13**
 
-![Etapa 13](img/imagem13.png)
+![Etapa 13](img/image13.png)
 
 **Figura 14**
 
-![Etapa 14](img/imagem14.png)
+![Etapa 14](img/image14.png)
 
 
 ---
@@ -158,7 +158,7 @@ Clique em **Preciso de Ajuda** para abrir o chat de assistência com IA. Você p
 
 **Figura 15**
 
-![Etapa 15](img/imagem15.png)
+![Etapa 15](img/image15.png)
 
 
 ---
@@ -170,7 +170,7 @@ Se já possuir classificações (inclusive de outros sistemas), use o botão **J
 
 **Figura 16**
 
-![Etapa 16](img/imagem16.png)
+![Etapa 16](img/image16.png)
 
 
 ---
@@ -184,4 +184,4 @@ A planilha final inclui:
 
 **Figura 17**
 
-![Etapa 17](img/imagem17.png)
+![Etapa 17](img/image17.png)
