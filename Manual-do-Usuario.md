@@ -7,7 +7,7 @@ Este manual oferece uma visão clara e prática do uso do sistema **QuoteClassif
 
 ## 🟢 Tela Inicial
 
-**Figura 01**  
+
 ![Figura 01](img/imagem1.png)
 
 ---
@@ -16,7 +16,6 @@ Este manual oferece uma visão clara e prática do uso do sistema **QuoteClassif
 
 Na tela inicial, insira o escopo da sua pesquisa qualitativa. Esse campo serve para contextualizar a atuação da IA durante a classificação dos quotes.
 
-**Figura 02**  
 ![Figura 02](img/imagem2.png)
 
 ---
@@ -25,7 +24,6 @@ Na tela inicial, insira o escopo da sua pesquisa qualitativa. Esse campo serve p
 
 Após salvar o escopo, o sistema avança automaticamente para o cadastro de constructos.
 
-**Figura 03**  
 ![Figura 03](img/imagem3.png)
 
 ---
@@ -40,7 +38,6 @@ Você pode cadastrar os constructos teóricos manualmente ou por planilha.
 - Preencha o **Nome** e a **Definição** de cada constructo.
 - Clique em **Salvar constructos**.
 
-**Figura 04**  
 ![Figura 04](img/imagem4.png)
 
 ### 📁 Cadastro por Planilha
@@ -48,7 +45,6 @@ Você pode cadastrar os constructos teóricos manualmente ou por planilha.
 - Faça upload de um arquivo `.xlsx` com colunas nomeadas `Nome` e `Definição`.
 - A visualização dos dados carregados será exibida automaticamente.
 
-**Figura 05**  
 ![Figura 05](img/imagem5.png)
 
 ---
@@ -60,7 +56,6 @@ Nesta etapa, você deve carregar a planilha que contém os quotes a serem classi
 - Selecione a coluna com os quotes.
 - Escolha a coluna onde a classificação será inserida.
 
-**Figura 06**  
 ![Figura 06](img/imagem6.png)
 
 ---
@@ -74,7 +69,6 @@ Selecione o modelo de IA mais adequado à sua abordagem:
 - `HybridQuoteClassifier` – combina embeddings com LLM.
 - `ConstructSimilarityClassifier` – foca na proximidade com os constructos.
 
-**Figura 07**  
 ![Figura 07](img/imagem7.png)
 
 ### 📌 Fornecer Exemplos Anotados (opcional)
@@ -85,12 +79,10 @@ Para modelos LLM e híbridos, você pode fornecer uma planilha com:
 - `Constructo`
 - `Justificativa`
 
-**Figura 08**  
 ![Figura 08](img/imagem8.png)
 
 Após o upload, associe cada coluna corretamente e clique em **Confirmar exemplos**.
 
-**Figura 09**  
 ![Figura 09](img/imagem9.png)
 
 ### ▶️ Iniciar a Classificação
@@ -99,10 +91,8 @@ Após o upload, associe cada coluna corretamente e clique em **Confirmar exemplo
 - Confirme ou revise o modelo selecionado.
 - Você pode interromper o processo clicando em **Interromper Classificação**.
 
-**Figura 10**  
 ![Figura 10](img/imagem10.png)
 
-**Figura 11**  
 ![Figura 11](img/imagem11.png)
 
 ---
@@ -115,15 +105,12 @@ Compare a classificação automática com a classificação manual para avaliar 
 - Selecione as colunas: `Classificação Manual`, `Classificação Automática`, e `Resultado`.
 - Se desejar, crie uma nova coluna para o resultado (Certa/Errada).
 
-**Figura 12**  
 ![Figura 12](img/imagem12.png)
 
-**Figura 13**  
 ![Figura 13](img/imagem13.png)
 
 Clique em **Avaliar Classificação**.
 
-**Figura 14**  
 ![Figura 14](img/imagem14.png)
 
 ---
@@ -133,7 +120,6 @@ Clique em **Avaliar Classificação**.
 Você pode acessar um chatbot de apoio clicando em **Preciso de Ajuda**.  
 O assistente responde com base no escopo da pesquisa e nas etapas do sistema.
 
-**Figura 15**  
 ![Figura 15](img/imagem15.png)
 
 ---
@@ -144,7 +130,6 @@ Se você já tiver um arquivo com classificações automáticas e manuais, cliqu
 
 **"Já tenho Classificações: Quero avaliar!"**
 
-**Figura 16**  
 ![Figura 16](img/imagem16.png)
 
 ---
@@ -157,5 +142,4 @@ O sistema gera um arquivo `.xlsx` com:
 - A comparação com a classificação manual (Certa/Errada);
 - A acurácia final informada no final da planilha.
 
-**Figura 17**  
 ![Figura 17](img/imagem17.png)
