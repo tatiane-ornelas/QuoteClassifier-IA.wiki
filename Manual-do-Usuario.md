@@ -8,7 +8,7 @@ Este manual oferece uma visão clara e prática do uso do sistema **QuoteClassif
 ## 🟢 Tela Inicial
 
 **Figura 01**  
-![Figura 01](img/image01.png)
+![Figura 01](img/imagem1.png)
 
 ---
 
@@ -17,7 +17,7 @@ Este manual oferece uma visão clara e prática do uso do sistema **QuoteClassif
 Na tela inicial, insira o escopo da sua pesquisa qualitativa. Esse campo serve para contextualizar a atuação da IA durante a classificação dos quotes.
 
 **Figura 02**  
-![Figura 02](img/imagem02.png)
+![Figura 02](img/imagem2.png)
 
 ---
 
@@ -26,7 +26,7 @@ Na tela inicial, insira o escopo da sua pesquisa qualitativa. Esse campo serve p
 Após salvar o escopo, o sistema avança automaticamente para o cadastro de constructos.
 
 **Figura 03**  
-![Figura 03](img/imagem03.png)
+![Figura 03](img/imagem3.png)
 
 ---
 
