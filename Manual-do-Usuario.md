@@ -5,18 +5,12 @@
 
 Este manual oferece uma visão clara e prática do uso do sistema QuoteClassifier-IA, abordando cada etapa desde o cadastro até a avaliação dos resultados.
 
-**Figura 01**
-
-![Figura 01](img/imagem01.png)
-
 
 ## 🟢 Tela inicial
 
+**Figura 01**
 
-
-**Figura 02**
-
-![Figura 02](img/imagem02.png)
+![Figura 01](img/imagem01.png)
 
 
 ## Etapa 1: Definir o Escopo da Pesquisa
@@ -25,9 +19,8 @@ O primeiro passo consiste em descrever o escopo da pesquisa qualitativa. Esse es
 
 Ao preencher o campo de escopo e clicar em Salvar escopo, o sistema prossegue automaticamente para a Etapa 2.
 
-**Figura 03**
-
-![Figura 03](img/imagem03.png)
+**Figura 02**
+![Figura 02](img/imagem02.png)
 
 
 ## 🔹 Etapa 2 – Cadastro de Constructos
@@ -46,10 +39,9 @@ Nesta etapa, o usuário informa os constructos teóricos que serão utilizados c
 - Assim que o arquivo é colocado, o sistema exibirá os dados da planilha na tela;
 - As colunas devem conter `Nome` e `Definição`.
 
-**Figura 04**
+**Figura 03**
 
-![Figura 04](img/imagem04.png)
-
+![Figura 03](img/imagem03.png)
 
 ## 🔹 Etapa 3 – Upload da Planilha com Quotes
 
@@ -64,9 +56,10 @@ Faça a associação entre as colunas da planilha e o que o sistema espera.
 
 Após definir as colunas, aparece a Etapa 4.
 
-**Figura 05**
 
-![Figura 05](img/imagem05.png)
+**Figura 04**
+
+![Figura 04](img/imagem04.png)
 
 
 ## 🔹 Etapa 4 – Classificação com IA
@@ -78,9 +71,9 @@ Escolha o modelo de IA mais adequado ao seu objetivo de pesquisa:
 - `HybridQuoteClassifier` (embeddings + LLM);
 - `ConstructSimilarityClassifier` (baseado em similaridade direta).
 
-**Figura 06**
+**Figura 05**
 
-![Figura 06](img/imagem06.png)
+![Figura 05](img/imagem05.png)
 
 
 ## 🔎 Inclusão de Exemplos Anotados (opcional)
@@ -95,9 +88,10 @@ Após carregar a planilha, associe as colunas corretamente.
 
 Clique em **Confirmar Exemplos** para visualizar os dados interpretados pela IA.
 
-**Figura 07**
 
-![Figura 07](img/imagem07.png)
+**Figura 06**
+
+![Figura 06](img/imagem06.png)
 
 
 ## ▶️ Iniciar Classificação com IA
