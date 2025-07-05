@@ -8,7 +8,7 @@ Este manual oferece uma visão clara e prática do uso do sistema **QuoteClassif
 ## 🟢 Tela Inicial
 
 **Figura 01**  
-![Figura 01](img/imagem01.png)
+![Figura 01](img/image01.png)
 
 ---
 
