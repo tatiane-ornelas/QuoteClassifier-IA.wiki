@@ -1,4 +1,4 @@
-# 📘 Manual do Usuário – QuoteClassifier-IA
+> # 📘 Manual do Usuário – QuoteClassifier-IA
 
 
 ## 📘 Manual do Usuário – QuoteClassifier-IA
@@ -131,7 +131,7 @@ Se clicar em **Sim**, o processo começa imediatamente.
 
 ![Figura 12](img/imagem12.png)
 
-> OBS.: É possível interromper a classificação a qualquer momento, clicando em **Interromper Classificação**
+* OBS.: É possível interromper a classificação a qualquer momento, clicando em **Interromper Classificação**
 
 **Figura 13**
 
