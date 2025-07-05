@@ -1,145 +1,150 @@
-
 # 📘 Manual do Usuário – QuoteClassifier-IA
 
-Este manual oferece uma visão clara e prática do uso do sistema **QuoteClassifier-IA**, com orientações detalhadas sobre cada etapa do processo.
 
----
+## 📘 Manual do Usuário – QuoteClassifier-IA
 
-## 🟢 Tela Inicial
+Este manual oferece uma visão clara e prática do uso do sistema QuoteClassifier-IA, abordando cada etapa desde o cadastro até a avaliação dos resultados.
+
+**Figura 01**
+
+![Figura 01](img/imagem01.png)
 
 
-![Figura 01](img/imagem1.png)
+## 🟢 Tela inicial
 
----
 
-## 🔹 Etapa 1 – Definir o Escopo da Pesquisa
 
-Na tela inicial, insira o escopo da sua pesquisa qualitativa. Esse campo serve para contextualizar a atuação da IA durante a classificação dos quotes.
+**Figura 02**
 
-![Figura 02](img/imagem2.png)
+![Figura 02](img/imagem02.png)
 
----
 
-## 🔄 Transição entre Etapas
+## Etapa 1: Definir o Escopo da Pesquisa
 
-Após salvar o escopo, o sistema avança automaticamente para o cadastro de constructos.
+O primeiro passo consiste em descrever o escopo da pesquisa qualitativa. Esse escopo é fundamental para que os modelos baseados em linguagem possam entender o contexto da análise.
 
-![Figura 03](img/imagem3.png)
+Ao preencher o campo de escopo e clicar em Salvar escopo, o sistema prossegue automaticamente para a Etapa 2.
 
----
+**Figura 03**
+
+![Figura 03](img/imagem03.png)
+
 
 ## 🔹 Etapa 2 – Cadastro de Constructos
 
-Você pode cadastrar os constructos teóricos manualmente ou por planilha.
+Nesta etapa, o usuário informa os constructos teóricos que serão utilizados como categorias para a classificação dos quotes.
 
-### 📝 Cadastro Manual
+**Opção A – Cadastro Manual**
 
-- Informe a quantidade de constructos (até 10).
-- Preencha o **Nome** e a **Definição** de cada constructo.
-- Clique em **Salvar constructos**.
+- Informe quantos constructos deseja cadastrar (máximo: 10);
+- Para cada um, preencha os campos de Nome e Definição;
+- Clique em Salvar Constructos ao finalizar.
 
-![Figura 04](img/imagem4.png)
+**Opção B – Cadastro via Planilha**
 
-### 📁 Cadastro por Planilha
+- Faça upload de um arquivo `.xlsx` contendo os constructos;
+- Assim que o arquivo é colocado, o sistema exibirá os dados da planilha na tela;
+- As colunas devem conter `Nome` e `Definição`.
 
-- Faça upload de um arquivo `.xlsx` com colunas nomeadas `Nome` e `Definição`.
-- A visualização dos dados carregados será exibida automaticamente.
+**Figura 04**
 
-![Figura 05](img/imagem5.png)
+![Figura 04](img/imagem04.png)
 
----
 
 ## 🔹 Etapa 3 – Upload da Planilha com Quotes
 
-Nesta etapa, você deve carregar a planilha que contém os quotes a serem classificados.
+O usuário carrega uma planilha com os trechos de entrevistas (quotes) que serão classificados.
 
-- Selecione a coluna com os quotes.
-- Escolha a coluna onde a classificação será inserida.
+Após o upload:
 
-![Figura 06](img/imagem6.png)
+- Selecione a coluna que contém os quotes;
+- Escolha a coluna onde será salva a classificação gerada.
 
----
+Faça a associação entre as colunas da planilha e o que o sistema espera.
+
+Após definir as colunas, aparece a Etapa 4.
+
+**Figura 05**
+
+![Figura 05](img/imagem05.png)
+
 
 ## 🔹 Etapa 4 – Classificação com IA
 
-Selecione o modelo de IA mais adequado à sua abordagem:
+Escolha o modelo de IA mais adequado ao seu objetivo de pesquisa:
 
-- `EmbeddingQuoteClassifier` – baseado em similaridade semântica.
-- `openai-3.5` ou `openai-4.0` – modelos LLM com compreensão de contexto.
-- `HybridQuoteClassifier` – combina embeddings com LLM.
-- `ConstructSimilarityClassifier` – foca na proximidade com os constructos.
+- `EmbeddingQuoteClassifier` (sem custo);
+- `openai-3.5` ou `openai-4.0` (modelos LLM);
+- `HybridQuoteClassifier` (embeddings + LLM);
+- `ConstructSimilarityClassifier` (baseado em similaridade direta).
 
-![Figura 07](img/imagem7.png)
+**Figura 06**
 
-### 📌 Fornecer Exemplos Anotados (opcional)
+![Figura 06](img/imagem06.png)
 
-Para modelos LLM e híbridos, você pode fornecer uma planilha com:
 
-- `Quote`
-- `Constructo`
-- `Justificativa`
+## 🔎 Inclusão de Exemplos Anotados (opcional)
 
-![Figura 08](img/imagem8.png)
+Para modelos LLM e híbridos, é possível fornecer uma planilha com exemplos. Deve conter:
 
-Após o upload, associe cada coluna corretamente e clique em **Confirmar exemplos**.
+- Coluna `Quote`
+- Coluna `Constructo`
+- Coluna `Justificativa`
 
-![Figura 09](img/imagem9.png)
+Após carregar a planilha, associe as colunas corretamente.
 
-### ▶️ Iniciar a Classificação
+Clique em **Confirmar Exemplos** para visualizar os dados interpretados pela IA.
 
-- Clique em **Iniciar Classificação com IA**.
-- Confirme ou revise o modelo selecionado.
-- Você pode interromper o processo clicando em **Interromper Classificação**.
+**Figura 07**
+
+![Figura 07](img/imagem07.png)
+
+
+## ▶️ Iniciar Classificação com IA
+
+- Clique em **Iniciar Classificação com IA**;
+- Confirme ou recuse o modelo;
+- O processo pode ser interrompido clicando em **Interromper Classificação**.
+
+Se clicar em **Não**, será possível escolher outro modelo e reiniciar.
+
+Se clicar em **Sim**, o processo começa imediatamente.
+
+**Figura 10**
 
 ![Figura 10](img/imagem10.png)
 
-![Figura 11](img/imagem11.png)
 
----
+## Etapa 5 – Avaliação dos Resultados
 
-## 🔹 Etapa 5 – Avaliação dos Resultados
+Com a classificação automática concluída, o sistema permite comparar com uma classificação manual.
 
-Compare a classificação automática com a classificação manual para avaliar a acurácia.
+- Faça o upload da planilha com os dados da classificação e da anotação manual;
+- Selecione as colunas de classificação manual, automática e resultado (ou crie uma nova);
+- Clique em **Avaliar Classificação**.
 
-- Faça upload da planilha com classificações manuais.
-- Selecione as colunas: `Classificação Manual`, `Classificação Automática`, e `Resultado`.
-- Se desejar, crie uma nova coluna para o resultado (Certa/Errada).
+> Antes de fazer o upload, abra a planilha e garanta que as informações estejam corretamente organizadas.
 
-![Figura 12](img/imagem12.png)
+Após a avaliação, será possível baixar a planilha com os resultados célula a célula e um relatório em PDF com os dados gerais.
+
+**Figura 13**
 
 ![Figura 13](img/imagem13.png)
 
-Clique em **Avaliar Classificação**.
-
-![Figura 14](img/imagem14.png)
-
----
 
 ## 💬 Suporte com Assistente IA
 
-Você pode acessar um chatbot de apoio clicando em **Preciso de Ajuda**.  
-O assistente responde com base no escopo da pesquisa e nas etapas do sistema.
+No topo da tela, clique em **Preciso de Ajuda** para abrir o chat com IA. Você pode tirar dúvidas sobre os modelos e o uso da ferramenta.
 
-![Figura 15](img/imagem15.png)
-
----
-
-## 📤 Acesso Direto à Avaliação
-
-Se você já tiver um arquivo com classificações automáticas e manuais, clique em:
-
-**"Já tenho Classificações: Quero avaliar!"**
+**Figura 16**
 
 ![Figura 16](img/imagem16.png)
 
----
 
-## ✅ Resultado Final
+## 📤 Acesso Direto à Avaliação
 
-O sistema gera um arquivo `.xlsx` com:
+Se já possuir classificações (inclusive de outros sistemas), clique em **Já tenho Classificações: Quero avaliar!** para pular direto para a avaliação.
 
-- A classificação automática;
-- A comparação com a classificação manual (Certa/Errada);
-- A acurácia final informada no final da planilha.
+**Figura 17**
 
 ![Figura 17](img/imagem17.png)
