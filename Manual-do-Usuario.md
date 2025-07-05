@@ -41,7 +41,7 @@ Você pode cadastrar os constructos teóricos manualmente ou por planilha.
 - Clique em **Salvar constructos**.
 
 **Figura 04**  
-![Figura 04](img/imagem04.png)
+![Figura 04](img/imagem4.png)
 
 ### 📁 Cadastro por Planilha
 
@@ -49,7 +49,7 @@ Você pode cadastrar os constructos teóricos manualmente ou por planilha.
 - A visualização dos dados carregados será exibida automaticamente.
 
 **Figura 05**  
-![Figura 05](img/imagem05.png)
+![Figura 05](img/imagem5.png)
 
 ---
 
@@ -61,7 +61,7 @@ Nesta etapa, você deve carregar a planilha que contém os quotes a serem classi
 - Escolha a coluna onde a classificação será inserida.
 
 **Figura 06**  
-![Figura 06](img/imagem06.png)
+![Figura 06](img/imagem6.png)
 
 ---
 
@@ -75,7 +75,7 @@ Selecione o modelo de IA mais adequado à sua abordagem:
 - `ConstructSimilarityClassifier` – foca na proximidade com os constructos.
 
 **Figura 07**  
-![Figura 07](img/imagem07.png)
+![Figura 07](img/imagem7.png)
 
 ### 📌 Fornecer Exemplos Anotados (opcional)
 
@@ -86,12 +86,12 @@ Para modelos LLM e híbridos, você pode fornecer uma planilha com:
 - `Justificativa`
 
 **Figura 08**  
-![Figura 08](img/imagem08.png)
+![Figura 08](img/imagem8.png)
 
 Após o upload, associe cada coluna corretamente e clique em **Confirmar exemplos**.
 
 **Figura 09**  
-![Figura 09](img/imagem09.png)
+![Figura 09](img/imagem9.png)
 
 ### ▶️ Iniciar a Classificação
 
