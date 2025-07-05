@@ -19,7 +19,9 @@ O primeiro passo consiste em descrever o escopo da pesquisa qualitativa. Esse es
 
 Ao preencher o campo de escopo e clicar em Salvar escopo, o sistema prossegue automaticamente para a Etapa 2.
 
+
 **Figura 02**
+
 ![Figura 02](img/imagem02.png)
 
 
