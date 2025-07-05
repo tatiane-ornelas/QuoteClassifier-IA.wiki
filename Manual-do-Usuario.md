@@ -1,6 +1,12 @@
 # 📘 Manual do Usuário – QuoteClassifier-IA
 
-Este manual oferece uma visão clara e prática do uso do sistema **QuoteClassifier-IA**, abordando cada etapa desde o cadastro até a avaliação dos resultados.
+Este manual oferece uma visão clara e prática do uso do sistema **QuoteClassifier-IA**, com orientações detalhadas sobre cada etapa do processo.
+
+
+---
+
+
+## 🟢 Tela Inicial
 
 📘  Manual do Usuário – QuoteClassifier-IA
 
@@ -8,7 +14,12 @@ Este manual oferece uma visão clara e prática do uso do sistema  QuoteClassifi
 
 🟢  Tela inicial
 
-Etapa 1: Definir o Escopo da Pesquisa
+
+---
+
+## 🔹 Etapa 1 – Definir o Escopo da Pesquisa
+
+
 
 O primeiro passo consiste em descrever o  escopo da pesquisa  qualitativa. Esse escopo é fundamental para que os modelos baseados em linguagem possam entender o contexto da análise.
 
@@ -88,7 +99,12 @@ Ao clicar em sim o processo de classificação   inicia :
 
 OBS.: O processo pode ser interrompido apertando-se o botão Interromper Classificação.
 
-## 🔹 Etapa 5 – Avaliação de Resultados
+
+---
+
+## 🔹 Etapa 5 – Avaliação dos Resultados
+
+
 
 Com a classificação automática concluída, o sistema permite comparar com uma classificação manual.
 
