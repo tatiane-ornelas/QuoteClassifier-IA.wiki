@@ -4,80 +4,184 @@
 Este manual oferece uma visão clara e prática do uso do sistema **QuoteClassifier-IA**, abordando cada etapa desde o cadastro até a avaliação dos resultados.
 
 
-Manual do usuário
-
-
 ## 🟢 Tela inicial
 
-Etapa 1 preenchida sem ainda clicar em Salvar escopo
 
+**Figura 01**
 
-### 🔄 Transição 1ª Etapa para 2ª. Etapa: após salvar escopo:
-
-
----
-
-## 🔹 Etapa 2: Cadastro de Constructos
-
-Manual
-
-Preenche a quantidade de constructos que se deseja cadastrar (MÁXIMO DE 10) e, para cada constructo preencher Nome e Descrição
-
-Preenchimento por planilha : arraste e solte a planilha para dentro do espaço definido ou clique e faça o upload.
-
-Assim que o arquivo é colocado, aparece para o usuário o conteúdo do arquivo na tela.
+![Etapa 01](img/imagem01.png)
 
 
 ---
 
-## 🔹 Etapa 3 – Upload da Planilha e Seleção de Colunas
+## 🔹 Etapa 1 – Definir o Escopo da Pesquisa
 
-Nessa etapa o usuário precisa informar a planilha com os quotes a serem classificados.
 
-Após carregar a planilha, informar qual é a coluna que se encontra os quotes e em qual coluna deve ser colocada a classificação gerada pelo programa.
+O primeiro passo consiste em descrever o **escopo da pesquisa** qualitativa. Esse escopo é fundamental para que os modelos baseados em linguagem possam entender o contexto da análise.
 
-Após definir as colunas de quotes e classificação, aparece a etapa 4
+
+**Figura 02**
+
+![Etapa 02](img/imagem02.png)
+
+
+### 🔄 Transição da Etapa 1 para a Etapa 2
+
+
+Após salvar o escopo, o sistema prossegue automaticamente para a próxima etapa.
+
+
+**Figura 03**
+
+![Etapa 03](img/imagem03.png)
 
 
 ---
 
-## 🔹 Etapa 4 – Classificação
+## 🔹 Etapa 2 – Cadastro de Constructos
 
-Escolha o modelo de classificação que deseja que seja executado, de acordo com os objetivos de sua pesquisa.
 
-Caso seja escolhido os modelos openai-3.5, openai-4.0 ou  HybridQuoteClassifier , s erá exibida a opção de incluir exemplos anotados, mas é opcional
+Nesta etapa, o usuário informa os **constructos teóricos** que serão utilizados como categorias para a classificação dos quotes.
 
-Ao incluir a planilha com exemplos de treinamento, o usuário deve associar as colunas da planilha referente a Quote, Constructo e Justificativa respectivamente
 
-Clicar   em  Confirmar exemplos, caso deseje verificar se os exemplos foram adequadamente carregados:
+### Opção A – Cadastro Manual
 
-Após as confirmações dos exemplos, clicar  em Iniciar a Classificação com IA e,  se  certifica do  que o modelo escolhido está correto,   clicar em sim.
 
-Caso na confirmação, verifique que o modelo está errado, clique em não
+- Informe quantos constructos deseja cadastrar (máximo: 10);
+- Para cada um, preencha os campos de **Nome** e **Definição**;
+- Clique em **Salvar Constructos** ao finalizar.
 
-Ao clicar em não, você pode escolher um novo modelo e clicar novamente em Iniciar Classificação .
+**Figura 04**
 
-Ao clicar em sim  inicia  o processo de classificação:
+![Etapa 04](img/imagem04.png)
 
-OBS.: O processo pode ser interrompido apertando-se o botão Interromper Classificação.
+### Opção B – Cadastro via Planilha
 
-Após o término da classificação, o arquivo classificado fica disponível  pra  download e abre-se a etapa de avaliação de resultados. Caso não deseje, clique em Iniciar nova Análise.
 
-Após abrir o arquivo de classificação, verifique se está do jeito correto para ser avaliado. Prepare o arquivo para avaliação.
+- Faça upload de um arquivo `.xlsx` contendo os constructos;
+- O sistema exibirá os dados da planilha na tela;
+- As colunas devem conter os títulos `Nome` e `Definição`.
 
-Na fase de avaliação, caso o deseje fazer a avaliação do modelo de classificação automática, o usuário deve fazer o upload da planilha adequada, dizer qual é a coluna de classificação manual, qual a coluna com a classificação automática e qual a coluna onde deve ser colocado o resultado da avaliação, linha a linha.
+**Figura 05**
 
-Caso deseje avaliar o classificador, faça o upload do arquivo classificado e relacione as colunas da sua planilha com a Coluna com classificação Manual, Coluna com Classificação automática e a coluna com o resultado. Caso não tenha a coluna com o resultado, você pode  criar nova  coluna e dar o nome desejado a ela.
+![Etapa 05](img/imagem05.png)
 
-Clicando em Avaliar Classificação, a avaliação é realizada e as informações são exibidas na tela para o usuário.
 
-O usuário deve fazer o download da avaliação  e verificar os resultados na planilha.
+---
 
-Funcionalidade  Preciso de Ajuda:
+## 🔹 Etapa 3 – Upload da Planilha com Quotes
 
-Ao clicar no botão Preciso de Ajuda aparece um  bot  IA que irá  reponder  ao usuário as dúvidas em relação a utilização do sistema.
+
+O usuário carrega uma planilha com os trechos de entrevistas (quotes) que serão classificados.
+Após o upload:
+- Selecione a **coluna que contém os quotes**;
+- Escolha a **coluna onde será salva a classificação gerada**.
+
+**Figura 06**
+
+![Etapa 06](img/imagem06.png)
+
+
+---
+
+## 🔹 Etapa 4 – Classificação com IA
+
+
+Escolha o modelo de IA mais adequado ao seu objetivo de pesquisa:
+
+- **EmbeddingQuoteClassifier** (sem custo);
+- **openai-3.5** ou **openai-4.0** (modelos LLM);
+- **HybridQuoteClassifier** (embeddings + LLM);
+- **ConstructSimilarityClassifier** (baseado em similaridade direta).
+
+**Figura 07**
+
+![Etapa 07](img/imagem07.png)
+
+### 🔎 Inclusão de Exemplos Anotados (opcional)
+Para modelos LLM e híbridos, é possível fornecer uma planilha com exemplos.
+Deve conter:
+- Coluna `Quote`
+- Coluna `Constructo`
+- Coluna `Justificativa`
+
+**Figura 08**
+
+![Etapa 08](img/imagem08.png)
+
+**Figura 09**
+
+![Etapa 09](img/imagem09.png)
+
+### ▶️ Iniciar Classificação com IA
+- Clique em **Iniciar Classificação com IA**;
+- Confirme ou recuse o modelo;
+- Pode ser interrompido clicando em **Interromper Classificação**.
+
+**Figura 10**
+
+![Etapa 10](img/imagem10.png)
+
+**Figura 11**
+
+![Etapa 11](img/imagem11.png)
+
+
+---
+
+## 🔹 Etapa 5 – Avaliação dos Resultados
+
+
+Com a classificação automática concluída, o sistema permite comparar com uma classificação manual.
+- Faça o upload da planilha classificada;
+- Selecione as colunas de classificação manual, automática e resultado (ou crie uma nova).
+
+**Figura 12**
+
+![Etapa 12](img/imagem12.png)
+
+**Figura 13**
+
+![Etapa 13](img/imagem13.png)
+
+**Figura 14**
+
+![Etapa 14](img/imagem14.png)
+
+
+---
+
+## 💬 Suporte com Assistente IA
+
+
+Clique em **Preciso de Ajuda** para abrir o chat de assistência com IA. Você pode perguntar sobre qualquer etapa do processo.
+
+**Figura 15**
+
+![Etapa 15](img/imagem15.png)
 
 
 ---
 
 ## 📤 Acesso Direto à Avaliação
+
+
+Se já possuir classificações (inclusive de outros sistemas), use o botão **Já tenho Classificações: Quero avaliar!**.
+
+**Figura 16**
+
+![Etapa 16](img/imagem16.png)
+
+
+---
+
+## ✅ Resultado Final
+
+
+A planilha final inclui:
+- Marcação de acertos/erros (Certa/Errada);
+- Cálculo automático da acurácia final.
+
+**Figura 17**
+
+![Etapa 17](img/imagem17.png)
