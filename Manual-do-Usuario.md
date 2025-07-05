@@ -9,7 +9,7 @@ Este manual oferece uma visão clara e prática do uso do sistema **QuoteClassif
 
 **Figura 01**
 
-![Etapa 01](img/imagem01.png)
+![Etapa 01](img/image01.png)
 
 
 ---
@@ -22,7 +22,7 @@ O primeiro passo consiste em descrever o **escopo da pesquisa** qualitativa. Ess
 
 **Figura 02**
 
-![Etapa 02](img/imagem02.png)
+![Etapa 02](img/image02.png)
 
 
 ### 🔄 Transição da Etapa 1 para a Etapa 2
@@ -33,7 +33,7 @@ Após salvar o escopo, o sistema prossegue automaticamente para a próxima etapa
 
 **Figura 03**
 
-![Etapa 03](img/imagem03.png)
+![Etapa 03](img/image03.png)
 
 
 ---
@@ -53,7 +53,7 @@ Nesta etapa, o usuário informa os **constructos teóricos** que serão utilizad
 
 **Figura 04**
 
-![Etapa 04](img/imagem04.png)
+![Etapa 04](img/image04.png)
 
 ### Opção B – Cadastro via Planilha
 
