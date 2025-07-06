@@ -23,7 +23,7 @@
 ## 💸 Custos Estimados (por quote)
 | Modelo                    | Custo Médio | Usa exemplos? |
 |---------------------------|-------------|----------------|
-| EmbeddingQuoteClassifier | R$ 0,00     | ❌             |
+| EmbeddingQuoteClassifier | R$ 0,00     |  ❌             |
 | openai-3.5               | R$ 0,005–0,02| ✅             |
 | openai-4                 | R$ 0,02–0,08 | ✅             |
 | HybridQuoteClassifier    | R$ 0,02–0,05 | ✅             |

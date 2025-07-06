@@ -1,6 +1,6 @@
-# 🧠 QuoteClassifier-IA – Visão Geral
+# 🧠 QuoteClassifier-AI – Visão Geral
 
-**QuoteClassifier-IA** é uma ferramenta baseada em IA voltada para pesquisadores que conduzem análises qualitativas com base em entrevistas. Sua principal função é classificar automaticamente trechos de entrevistas (quotes) em constructos teóricos definidos pelo usuário.
+**QuoteClassifier-AI** é uma ferramenta baseada em Inteligência Artificial voltada para pesquisadores que conduzem análises qualitativas com base em entrevistas. Sua principal função é classificar automaticamente trechos de entrevistas (quotes) em constructos teóricos definidos pelo usuário.
 
 ## 🔍 Funcionalidades Principais
 

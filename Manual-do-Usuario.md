@@ -1,7 +1,7 @@
-> # 📘 Manual do Usuário – QuoteClassifier-IA
+> # 📘 Manual do Usuário – QuoteClassifier-AI
 
 
-## 📘 Manual do Usuário – QuoteClassifier-IA
+## 📘 Manual do Usuário – QuoteClassifier-AI
 
 Este manual oferece uma visão clara e prática do uso do sistema QuoteClassifier-IA, abordando cada etapa desde o cadastro até a avaliação dos resultados.
 
